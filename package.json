@@ -1,0 +1,10 @@
+{
+  "name": "sawit-app",
+  "version": "1.0.0",
+  "description": "Kalkulator Hasil Sawit",
+  "scripts": {
+    "build": "echo 'Build successful'"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
